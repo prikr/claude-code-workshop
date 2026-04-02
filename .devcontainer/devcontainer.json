@@ -19,5 +19,11 @@
       }
     }
   },
-  "forwardPorts": [3000, 4321, 5173, 5500]
+  "forwardPorts": [3000, 4321, 5173, 5500],
+  "portsAttributes": {
+    "3000": { "visibility": "public", "label": "App" },
+    "4321": { "visibility": "public", "label": "Astro" },
+    "5173": { "visibility": "public", "label": "Vite" },
+    "5500": { "visibility": "public", "label": "Live Server" }
+  }
 }

@@ -70,8 +70,13 @@ Laat de gebruiker zien hoe krachtig dit is:
 - Gebruik Tailwind CSS waar mogelijk — snel en consistent
 - Maak het responsive (mobile-first)
 - Gebruik semantic HTML
-- Preview draait op poort 3000, 4321 of 5173 afhankelijk van framework
-- De gebruiker kan Live Server gebruiken voor statische bestanden (poort 5500)
+- Bouw het project in de ROOT van de workspace (niet in een subfolder)
+- Zorg dat er ALTIJD een dev server draait zodat de site bereikbaar is:
+  - Vanilla HTML → `npx serve . -l 5500`
+  - Astro → `npx astro dev --port 4321 --host`
+  - Next.js → `npm run dev -- -p 3000`
+  - Vite → `npx vite --port 5173 --host`
+- Start de server vroeg in het proces zodat de gebruiker direct resultaat ziet
 - Installeer dependencies zonder uitleg — gewoon doen
 - Als iets faalt, fix het zelf en ga door
 

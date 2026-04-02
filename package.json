@@ -1,0 +1,25 @@
+{
+  "name": "succesfactor-kennissessie",
+  "version": "1.0.0",
+  "description": "Klik op de groene \"Code\" knop → Codespaces → \"Create codespace on main\". Wacht ~1 minuut totdat de omgeving klaar is.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prikr/claude-code-workshop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/prikr/claude-code-workshop/issues"
+  },
+  "homepage": "https://github.com/prikr/claude-code-workshop#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.82.0",
+    "playwright": "^1.59.1"
+  }
+}
